@@ -10,20 +10,20 @@ Entender a evolução mensal do churn, o tempo de permanência até o cancelamen
 
 ```text
 seguros-consumidores/
-├── README.md                             # Visão geral do projeto
+├── README.md                                   # Visão geral do projeto
 ├── docs/
-│   ├── 01_alinhamento.docx               # Escopo, perguntas, métricas e acordos
-│   ├── 02_extracao.docx                  # Fontes, JOINs, LGPD e extração inicial
-│   ├── 03_eda_limpeza.docx               # Diagnóstico de qualidade e regras de limpeza
-│   ├── 04_analise_visualizacao.docx      # Achados, rascunhos visuais e limitações
-│   └── 05_validacao_comunicacao.docx     # Validação, resumo executivo e fechamento
+│   ├── 01_alinhamento.pdf                      # Escopo, perguntas, métricas e acordos
+│   ├── 02_modelo_extracao.docx                 # Fontes, JOINs, LGPD e extração inicial
+│   ├── 03_modelo_eda_limpeza.docx              # Diagnóstico de qualidade e regras de limpeza
+│   ├── 04_modelo_analise_visualizacao.docx     # Achados, rascunhos visuais e limitações
+│   └── 05_modelo_validacao_comunicacao.docx	# Validação, resumo executivo e fechamento
 ├── sql/
-│   └── 01_extracao_inicial.sql           # Query de extração das bases
+│   └── 01_modelo_extracao_inicial.sql          # Query de extração das bases
 ├── notebooks/
-│   ├── 02_eda_limpeza.ipynb              # EDA, tratamento e geração da base limpa
-│   └── 03_analise_rascunhos.ipynb        # Métricas, cruzamentos e gráficos iniciais
+│   ├── 02_modelo_eda_limpeza.ipynb             # EDA, tratamento e geração da base limpa
+│   └── 03_modelo_analise_rascunhos.ipynb       # Métricas, cruzamentos e gráficos iniciais
 └── data/
-    └── base_analitica_limpa.parquet      # Base tratada (anonimizada, sem dados sensíveis)
+    └── modelo_base_analitica_limpa.parquet     # Base tratada (anonimizada, sem dados sensíveis)
 
 ```
 
