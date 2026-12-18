@@ -13,7 +13,7 @@ seguros-consumidores/
 ├── README.md                                   # Visão geral do projeto
 ├── docs/
 │   ├── 01_alinhamento.pdf                      # Escopo, perguntas, métricas e acordos
-│   ├── 02_modelo_extracao.docx                 # Fontes, JOINs, LGPD e extração inicial
+│   ├── 02extracao.pdf                          # Fontes, JOINs, LGPD e extração inicial
 │   ├── 03_modelo_eda_limpeza.docx              # Diagnóstico de qualidade e regras de limpeza
 │   ├── 04_modelo_analise_visualizacao.docx     # Achados, rascunhos visuais e limitações
 │   └── 05_modelo_validacao_comunicacao.docx	# Validação, resumo executivo e fechamento
